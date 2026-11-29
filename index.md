@@ -13,10 +13,13 @@ title: Home
   </p>
 
   <div class="card-section">
-    <span class="section-label">Projects</span>
-    <div class="minimal-links">
+    <span class="section-label">Side projects</span>
+    <div class="project-list">
       {% for project in site.data.projects %}
-      <a href="{{ project.url }}" class="btn primary" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+      <div class="project">
+        <a href="{{ project.url }}" class="btn primary" target="_blank" rel="noopener noreferrer">{{ project.name }}{% if project.source %}<span class="btn-tag"> &middot; source</span>{% endif %}</a>
+        <p class="project-description">{{ project.description }}</p>
+      </div>
       {% endfor %}
     </div>
   </div>

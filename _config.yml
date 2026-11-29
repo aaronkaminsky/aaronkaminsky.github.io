@@ -1,6 +1,6 @@
 # Jekyll configuration
 title: Aaron Kaminsky
-description: Technical Architect | Enterprise Software Systems, SaaS, Financial Planning & Data Analytics
+description: "Aaron Kaminsky's personal corner of the web: small side projects, books, and things I find interesting. Technical architect by day."
 url: "https://foggysunrise.xyz"
 baseurl: ""
 markdown: kramdown

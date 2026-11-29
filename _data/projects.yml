@@ -1,2 +1,7 @@
 - name: Virtual Deck
   url: "https://cards.foggysunrise.xyz"
+  description: "A shared online card table for a standard 52-card deck"
+- name: Earmark
+  url: "https://github.com/aaronkaminsky/earmark"
+  description: "A self-hosted tracker for books you have read or want to read, including series tracking"
+  source: true
